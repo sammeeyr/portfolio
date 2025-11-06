@@ -1,7 +1,7 @@
 # portfolio
 My Portfolio
 
-Below are links to some of my Projectsv
+Below are links to some of my Project
 
 Web Development for Tech Services Provider Firm - https://cubetechconsults.com.ng/
 
